@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ink-950 text-warm-white antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brass-400/70 ring-offset-2 ring-offset-ink-950;
+  }
+}
